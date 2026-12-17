@@ -1,7 +1,7 @@
 # Atlas Game Engine
 
 Atlas Game Engine is a local-first, cross-platform game engine prototype focused on simple workflows for indie developers.
-
+---
 ## Current MLP Scope
 
 This repository now provides an auditable **MLP foundation** for:
